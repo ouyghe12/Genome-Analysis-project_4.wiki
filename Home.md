@@ -48,10 +48,8 @@ graph TD
 | 16/4 | --    | Aligner            | --         | RNA-seq/WGS   | STAR        | 1.5h           |
 | 18/4 | --    | Aligner            | --         | RNA-seq/WGS   | STAR        | 1.5h           |
 | 22/4 | --    | Annotation         | --         | WGS           | BRAKER      | --             |
-| 23/4 | --    | Differential       | --         | RNA-seq/WGS   | Htseq       | 5h             |
-|      |       | Expression         |            |               |             |                |
-| 25/4 | --    | Differential       | --         | RNA-seq/WGS   | Deseq2      | 3h             |
-|      |       | Expression         |            |               |             |                |
+| 23/4 | --    | Expression         | --         | RNA-seq/WGS   | Htseq       | 5h             |
+| 25/4 | --    | Expression         | --         | RNA-seq/WGS   | Deseq2      | 3h             |
 | 29/4 | --    | Extra analyses     | --         | WGS (PacBio)  | Flye        | 5h             |
 | 30/4 | --    | Extra analyses     | --         | WGS (PacBio)  | Canu        | 17h            |
 | 2/5  | --    | Extra analyses     | --         | WGS           | MUMmerplot  | 30min          |
