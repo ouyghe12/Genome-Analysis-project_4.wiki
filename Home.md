@@ -24,25 +24,14 @@ This study aims to describe a draft genome assembly of the D.zibethinus Musang K
 
 ```mermaid
 graph TD
-    RNA_fasta(RNA.fasta) --> Trimmomatic2
-    PacBio_fasta(PacBio.fasta) --> Flye
-    Flye --> Flye_fasta(Flye.fasta)
-    Flye_fasta --> BWA
-    Illumina_fasta(Illumina.fasta) --> Trimmomatic1
-    Trimmomatic2 --> STAR
-    Flye_fasta --> Pilon
-    Trimmomatic2 --> BWA
-    STAR --> RNA_bam(RNA.bam)
-    BWA --> Illumina_bam(Illumina.bam)
-    RNA_bam --> RepeatMasker
-    Illumina_bam --> Pilon
-    Pilon --> Pilon_fasta(Pilon.fasta) --> Quast
-    Pilon_fasta --> RepeatMasker
-    RepeatMasker --> STAR
-    RNA_bam(RNA.bam) --> BRAKER --> annotation_gff(annotation.gff)
+    RNA_fasta(RNA.fasta) --> Trimmomatic2 --> STAR --> RNA_bam(RNA.bam) --> BRAKER --> annotation_gff(annotation.gff) --> Htseq --> count --> DESeq2
     RNA_bam --> Htseq
-    annotation_gff --> Htseq --> count
-    count --> DESeq2
+    PacBio_fasta(PacBio.fasta) --> Flye --> Flye_fasta(Flye.fasta)
+    Flye_fasta --> BWA
+    Illumina_fasta(Illumina.fasta) --> Trimmomatic1 --> BWA --> Illumina_bam(Illumina.bam)
+    Flye_fasta(Flye.fasta) --> Pilon --> Pilon_fasta(Pilon.fasta) --> Quast 
+    Illumina_bam --> Pilon
+    Pilon_fasta --> RepeatMasker --> STAR
 ```
 
 ## - Time frame
