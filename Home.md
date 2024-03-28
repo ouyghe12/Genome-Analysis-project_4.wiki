@@ -61,6 +61,6 @@ graph TD
 
 
 ### - Data management plan
-<img width="214" alt="image" src="https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/8696ef86-621c-4d6b-8fb8-dc594c816f38">
+![image](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/ba6ac726-ef41-4e58-9cae-1c7e481ce170)
 
 
