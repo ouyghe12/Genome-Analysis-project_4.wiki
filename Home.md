@@ -39,7 +39,7 @@ graph TD
 | Day  | Hours | Process            | Status     | Data Type     | Software    | Estimated Time |
 |------|-------|--------------------|------------|---------------|-------------|----------------|
 | 28/3 | 4     | Project Planning   | Completed  | --            | Github      | 4h             |
-| 30/3 | --    | Preprocessing      | --         | WGS (Illumina)| Trimmomatic | 1h             |
+| 8/4  | 0.2   | Preprocessing      | Completed  | WGS (Illumina)| Trimmomatic | 1h             |
 | 8/4  | --    | DNA assembly       | --         | WGS (PacBio)  | Flye        | 5h             |
 | 9/4  | --    | Aligner            | --         | WGS           | BWA         | 2h             |
 | 11/4 | --    | DNA assembly       | --         | WGS           | Pilon       | 1h             |
