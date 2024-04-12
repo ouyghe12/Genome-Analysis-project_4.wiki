@@ -41,7 +41,7 @@ graph TD
 | 28/3 | 4     | Project Planning   | Completed  | --            | Github      | 4h             |
 | 8/4  | 0.2   | Preprocessing      | Completed  | WGS (Illumina)| Trimmomatic | 1h             |
 | 8/4  | 3.6   | DNA assembly       | Completed  | WGS (PacBio)  | Flye        | 5h             |
-| 9/4  | --    | Aligner            | --         | WGS           | BWA         | 2h             |
+| 12/4 | 1.0   | Aligner            | Completed  | WGS           | BWA         | 2h             |
 | 11/4 | --    | DNA assembly       | --         | WGS           | Pilon       | 1h             |
 | 12/4 | --    | Evaluation         | --         | WGS           | Quast       | 30min          |
 | 12/4 | --    | DNA assembly       | --         | WGS           | RepeatMasker| 1h             |
