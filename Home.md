@@ -18,6 +18,7 @@ This study aims to describe a draft genome assembly of the D.zibethinus Musang K
 | SRR6156066  | RNA-seq  | Aril 2 of D. zibethinus (Monthong)          | Illumina|
 | SRR6156067  | RNA-seq  | Aril 3 of D. zibethinus (Monthong)          | Illumina|
 | SRR6156069  | RNA-seq  | Aril 1 of D. zibethinus (Monthong)          | Illumina|
+| SRR6040095  | RNA-seq  | Aril 1 of D. zibethinus (Musang King)       | Illumina|
 
 
 ## - Which analyses / software
