@@ -43,6 +43,7 @@ graph TD
 | 8/4  | 3.6   | DNA assembly       | Completed  | WGS (PacBio)  | Flye        | 5h             |
 | 12/4 | 1.0   | Aligner            | Completed  | WGS           | BWA         | 2h             |
 | 12/4 | 1.0   | DNA assembly       | Completed  | WGS           | Pilon       | 1h             |
+| 13/4 | 0.2   | RNA Preprocessing  | Completed  | RNA-seq       | Trimmomatic | 0.5h           |
 | 12/4 | --    | Evaluation         | --         | WGS           | Quast       | 30min          |
 | 12/4 | --    | DNA assembly       | --         | WGS           | RepeatMasker| 1h             |
 | 16/4 | --    | Aligner            | --         | RNA-seq/WGS   | STAR        | 1.5h           |
