@@ -63,6 +63,7 @@ graph TD
 
 
 ### - Data management plan
+```text
 Data Management Plan
 ├── Align
 │   ├── p_i_bwa.sh
@@ -83,7 +84,7 @@ Data Management Plan
 │   │   ├── pilon.fasta
 │   │   ├── pilon.fasta.cat.gz
 │   │   └── pilon_repeatmasker.sh
-│   └── assembly_pilon.sh
+│   │   └──assembly_pilon.sh
 ├── Evaluation
 │   ├── flye_quast
 │   ├── pilon_quast
@@ -92,39 +93,40 @@ Data Management Plan
 ├── Illumina
 │   ├── SRR6058604_scaffold_06.1P.fastq.gz
 │   ├── SRR6058604_scaffold_06.2P.fastq.gz
-│   └── preprocessing
-│       ├── SRR6058604_scaffold_06_paired.1P.fastq.gz
-│       ├── SRR6058604_scaffold_06_paired.2P.fastq.gz
-│       ├── SRR6058604_scaffold_06_unpaired.1P.fastq.gz
-│       ├── SRR6058604_scaffold_06_unpaired.2P.fastq.gz
-│       └── illumina_pre.sh
+├── preprocessing
+│   ├── SRR6058604_scaffold_06_paired.1P.fastq.gz
+│   ├── SRR6058604_scaffold_06_paired.2P.fastq.gz
+│   ├── SRR6058604_scaffold_06_unpaired.1P.fastq.gz
+|   ├── SRR6058604_scaffold_06_unpaired.2P.fastq.gz
+│   └── illumina_pre.sh
 ├── PacBio
 │   └── SRR6037732_scaffold_06.fq.gz
 ├── RNA_seq
-│   ├── SRR6040092_scaffold_06.1.fastq.gz
-│   ├── SRR6040092_scaffold_06.2.fastq.gz
-│   ├── SRR6040093_scaffold_06.1.fastq.gz
-│   ├── SRR6040093_scaffold_06.2.fastq.gz
-│   ├── SRR6040094_scaffold_06.1.fastq.gz
-│   ├── SRR6040094_scaffold_06.2.fastq.gz
-│   ├── SRR6040096_scaffold_06.1.fastq.gz
-│   ├── SRR6040096_scaffold_06.2.fastq.gz
-│   ├── SRR6040097_scaffold_06.1.fastq.gz
-│   ├── SRR6040097_scaffold_06.2.fastq.gz
-│   ├── SRR6156066_scaffold_06.1.fastq.gz
-│   ├── SRR6156066_scaffold_06.2.fastq.gz
-│   ├── SRR6156067_scaffold_06.1.fastq.gz
-│   ├── SRR6156067_scaffold_06.2.fastq.gz
-│   ├── SRR6156069_scaffold_06.1.fastq.gz
-│   ├── SRR6156069_scaffold_06.2.fastq.gz
+|    └── trimmed
+│        └── SRR6040092_scaffold_06.1.fastq.gz
+│        ├── SRR6040092_scaffold_06.2.fastq.gz
+│        ├── SRR6040093_scaffold_06.1.fastq.gz
+│        ├── SRR6040093_scaffold_06.2.fastq.gz
+│        ├── SRR6040094_scaffold_06.1.fastq.gz
+│        ├── SRR6040094_scaffold_06.2.fastq.gz
+│        ├── SRR6040096_scaffold_06.1.fastq.gz
+│        ├── SRR6040096_scaffold_06.2.fastq.gz
+│        ├── SRR6040097_scaffold_06.1.fastq.gz
+│        ├── SRR6040097_scaffold_06.2.fastq.gz
+│        ├── SRR6156066_scaffold_06.1.fastq.gz
+│        ├── SRR6156066_scaffold_06.2.fastq.gz
+│        ├── SRR6156067_scaffold_06.1.fastq.gz
+│        ├── SRR6156067_scaffold_06.2.fastq.gz
+│        ├── SRR6156069_scaffold_06.1.fastq.gz
+│        ├── SRR6156069_scaffold_06.2.fastq.gz
 │   ├── untrimmed
-│   │   └── rna_pre.sh
-│   └── trimmed
+│       └── rna_pre.sh
 │       ├── SRR6040095_scaffold_06.1.fastq.gz
 │       ├── SRR6040095_scaffold_06.2.fastq.gz
 │       ├── SRR6040095_scaffold_06_paired.1.fastq.gz
 │       ├── SRR6040095_scaffold_06_paired.2.fastq.gz
 │       ├── SRR6040095_scaffold_06_unpaired.1.fastq.gz
 │       └── SRR6040095_scaffold_06_unpaired.2.fastq.gz
+```
 
 
