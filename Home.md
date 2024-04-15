@@ -63,6 +63,65 @@ graph TD
 
 
 ### - Data management plan
-![image](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/ba6ac726-ef41-4e58-9cae-1c7e481ce170)
-
+- Align
+  - p_i_bwa.sh
+  - p_i_bwa_un.sh
+  - sam_bam.sh
+  - sam_bam_un.sh
+  - sorted_output.bam
+  - sorted_output_un.bam
+- DNA_assembly
+  - 00-assembly
+  - 10-consensus
+  - 20-repeat
+  - 30-contigger
+  - 40-polishing
+  - assembly.fasta
+  - pacbio_assembly.sh
+  - pilon
+    - pilon.fasta
+    - pilon.fasta.cat.gz
+    - pilon_repeatmasker.sh
+    - assembly_pilon.sh
+- Evaluation
+  - flye_quast
+  - pilon_quast
+  - flye_quast.sh
+  - pilon_quast.sh
+- illumina
+  - SRR6058604_scaffold_06.1P.fastq.gz
+  - SRR6058604_scaffold_06.2P.fastq.gz
+- PacBio
+  - SRR6037732_scaffold_06.fq.gz
+- preprocessing
+  - SRR6058604_scaffold_06_paired.1P.fastq.gz
+  - SRR6058604_scaffold_06_paired.2P.fastq.gz
+  - SRR6058604_scaffold_06_unpaired.1P.fastq.gz
+  - SRR6058604_scaffold_06_unpaired.2P.fastq.gz
+  - illumina_pre.sh
+- RNA_seq
+  - SRR6040092_scaffold_06.1.fastq.gz 
+  - SRR6040092_scaffold_06.2.fastq.gz 
+  - SRR6040093_scaffold_06.1.fastq.gz 
+  - SRR6040093_scaffold_06.2.fastq.gz 
+  - SRR6040094_scaffold_06.1.fastq.gz 
+  - SRR6040094_scaffold_06.2.fastq.gz 
+  - SRR6040096_scaffold_06.1.fastq.gz 
+  - SRR6040096_scaffold_06.2.fastq.gz 
+  - SRR6040097_scaffold_06.1.fastq.gz 
+  - SRR6040097_scaffold_06.2.fastq.gz 
+  - SRR6156066_scaffold_06.1.fastq.gz 
+  - SRR6156066_scaffold_06.2.fastq.gz 
+  - SRR6156067_scaffold_06.1.fastq.gz 
+  - SRR6156067_scaffold_06.2.fastq.gz 
+  - SRR6156069_scaffold_06.1.fastq.gz 
+  - SRR6156069_scaffold_06.2.fastq.gz 
+  - untrimm
+    - rna_pre.sh
+    - SRR6040095_scaffold_06.1.fastq.gz 
+    - SRR6040095_scaffold_06.2.fastq.gz 
+    - SRR6040095_scaffold_06_paired.1.fastq.gz
+    - SRR6040095_scaffold_06_paired.2.fastq.gz
+    - SRR6040095_scaffold_06_unpaired.1.fastq.gz
+    - SRR6040095_scaffold_06_unpaired.2.fastq.gz
 
