@@ -33,6 +33,7 @@ graph TD
     Flye_fasta(Flye.fasta) --> Pilon --> Pilon_fasta(Pilon.fasta) --> Quast 
     Illumina_bam --> Pilon
     Pilon_fasta --> RepeatMasker --> STAR
+    RepeatMasker --> BRAKER
 ```
 
 ## - Time frame
