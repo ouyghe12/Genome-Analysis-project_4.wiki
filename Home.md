@@ -47,7 +47,7 @@ graph TD
 | 13/4 | 0.2   | RNA Preprocessing  | Completed  | RNA-seq       | Trimmomatic | 0.5h           |
 | 14/4 | 0.1   | Evaluation         | Completed  | WGS           | Quast       | 30min          |
 | 14/4 | 7.1   | DNA assembly       | Completed  | WGS           | RepeatMasker| 1h             |
-| 16/4 | 3.5   | Aligner            | Completed  | RNA-seq/WGS   | STAR        | 1.5h           |
+| 16/4 | 3.5   | Aligner            | Completed  | RNA-seq/WGS   | STAR        | 3h             |
 | 22/4 | --    | Annotation         | --         | WGS           | BRAKER      | --             |
 | 23/4 | --    | Expression         | --         | RNA-seq/WGS   | Htseq       | 5h             |
 | 25/4 | --    | Expression         | --         | RNA-seq/WGS   | DEseq2      | 3h             |
