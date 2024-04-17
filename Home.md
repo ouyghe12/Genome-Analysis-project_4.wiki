@@ -49,7 +49,7 @@ graph TD
 | 14/4 | 0.1   | Evaluation         | Completed  | WGS           | Quast       | 30min          |
 | 14/4 | 7.1   | DNA assembly       | Completed  | WGS           | RepeatMasker| 1h             |
 | 16/4 | 3.5   | Aligner            | Completed  | RNA-seq/WGS   | STAR        | 3h             |
-| 22/4 | --    | Annotation         | --         | WGS           | BRAKER      | --             |
+| 22/4 | 7.4   | Annotation         | Completed  | WGS           | BRAKER      | 9h             |
 | 23/4 | --    | Expression         | --         | RNA-seq/WGS   | Htseq       | 5h             |
 | 25/4 | --    | Expression         | --         | RNA-seq/WGS   | DEseq2      | 3h             |
 | 29/4 | --    | Extra analyses     | --         | WGS (PacBio)  | Flye        | 5h             |
