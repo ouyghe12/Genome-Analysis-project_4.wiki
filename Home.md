@@ -53,7 +53,7 @@ graph TD
 | 19/4 | 0.5   | Expression         | Completed  | RNA-seq/WGS   | Htseq       | 5h             |
 | 25/4 | 10h   | Expression         | Completed  | RNA-seq/WGS   | DEseq2      | 3h             |
 | 8/5  | 2.5h  | Extra analyses     | Completed  | WGS (PacBio)  | Flye        | 5h             |
-| 30/4 | --    | Extra analyses     | --         | WGS (PacBio)  | Canu        | 17h            |
+| 9/5  | 21h   | Extra analyses     | Completed  | WGS (PacBio)  | Canu        | 17h            |
 | 2/5  | --    | Extra analyses     | --         | WGS           | MUMmerplot  | 30min          |
 | 6/5  | --    | Extra analyses     | --         | RNA-seq       | Trinity     | 2h             |
 | 7/5  | --    | Extra analyses     | --         | RNA-seq       | Trinity     | 2h             |
