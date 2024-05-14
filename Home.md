@@ -34,6 +34,8 @@ graph TD
     Illumina_bam --> Pilon
     Pilon_fasta --> RepeatMasker --> STAR
     RepeatMasker --> BRAKER
+    RNA_bam(RNA.bam) --> VCF --> R
+    annotation_gff(annotation.gff) --> GO/KEGG
 ```
 
 ## - Time frame
@@ -54,11 +56,11 @@ graph TD
 | 25/4 | 10h   | Expression         | Completed  | RNA-seq/WGS   | DEseq2      | 3h             |
 | 8/5  | 2.5h  | Extra analyses     | Completed  | WGS (PacBio)  | Flye        | 5h             |
 | 9/5  | 21h   | Extra analyses     | Completed  | WGS (PacBio)  | Canu        | 17h            |
-| 2/5  | --    | Extra analyses     | --         | WGS           | MUMmerplot  | 30min          |
-| 6/5  | --    | Extra analyses     | --         | RNA-seq       | Trinity     | 2h             |
-| 7/5  | --    | Extra analyses     | --         | RNA-seq       | Trinity     | 2h             |
-| 8/5  | --    | Extra analyses     | --         | RNA-seq       | Trinity     | 2h             |
-| 13/5 | --    | Writing Report     | --         | --            | Word        | 5h             |
+| 9/5  | 4h    | Extra analyses     | Completed  | WGS           | BUSCO       | 2h             |
+| 9/5  | 0.5h  | Extra analyses     | Completed  | WGS           | MUMmer      | 30min          |
+| 13/5 | 5.5h  | Extra analyses     | Completed  | RNA-seq       | Trinity     | 6h             |
+| 13/5 | 3h    | Extra analyses     | Completed  | RNA-seq       | GO/KEGG     | 2h             |
+| 13/5 | 0.5h  | Extra analyses     | Completed  | RNA-seq       | vcftools    | 30min          |
 | 15/5 | --    | Writing Report     | --         | --            | Word        | 5h             |
 
 
@@ -66,30 +68,106 @@ graph TD
 ```text
 Data Management Plan
 ├── Align
+|   ├── RNA_pilon
+│   │   ├── different_expreesion
+│   │   |    ├── RNA_Pilon_STAR.sh
+|   |   |    └── *.bam
+|   |   ├── index
+|   |   ├── merge_bam.sh
+|   |   └── merge.bam
+|   ├── VCF
+|   |   ├── combine.sh
+│   │   ├── rna_vcf.sh
+|   |   ├── SNP_freq.sh
+|   |   ├── *.vcf
+|   |   ├── *.frq
+|   |   ├── vcf.R
+|   |   ├── merged.vcf
+│   │   └──assembly_pilon.sh
 │   ├── p_i_bwa.sh
 │   ├── p_i_bwa_un.sh
 │   ├── sam_bam.sh
 │   ├── sam_bam_un.sh
 │   ├── sorted_output.bam
 │   └── sorted_output_un.bam
+├── Annotation
+|   ├── augustus_config
+|   ├── braker
+|   |   ├── Durio_zibethinus
+|   |   |    ├── augustus.hints.gff
+|   |   |    ├── augustus.hints.gtf
+|   |   |    ├── genemark_hintsfile.gff
+|   |   |    └── hintsfile.gff
+|   ├── annotation_emapper_cds.sh
+|   ├── annotation_emapper.sh
+|   ├── annotation_seq.sh
+|   ├── annotation.sh
+|   ├── blast_match.sh
+|   ├── *_cds.fasta
+|   └── output_prefix.emapper.annotations
 ├── DNA_assembly
-│   ├── 00-assembly
-│   ├── 10-consensus
-│   ├── 20-repeat
-│   ├── 30-contigger
-│   ├── 40-polishing
-│   ├── assembly.fasta
-│   ├── pacbio_assembly.sh
+│   ├── canu
+|   |   ├── out
+|   |   |    ├── canu_assembly.correctedReads.fasta.gz
+|   |   |    └── canu_assembly.trimmedReads.fasta.gz
+|   |   ├── out_0.035
+|   |   |    └── canu_assembly.contigs.fasta
+|   |   ├── out_0.050
+|   |   |    └── canu_assembly.contigs.fasta
+|   |   └── canu.sh
+│   ├── flye
+|   |   ├── pacbio_assembly.sh
+|   |   └── assembly.fasta
+│   ├── modified_flye
+|   |   ├── modified_flye.sh
+|   |   └── assembly.fasta
 │   ├── pilon
 │   │   ├── pilon.fasta
-│   │   ├── pilon.fasta.cat.gz
-│   │   └── pilon_repeatmasker.sh
-│   │   └──assembly_pilon.sh
+│   │   ├── pilon_repeatmasker.sh
+│   │   └── assembly_pilon.sh
 ├── Evaluation
-│   ├── flye_quast
-│   ├── pilon_quast
-│   ├── flye_quast.sh
-│   └── pilon_quast.sh
+│   ├── busco
+|   |   ├── canu_0.05
+|   |   |    └── short_summary.specific.embryophyta_odb10.canu_0.05_busco.txt
+|   |   ├── canu_0.035
+|   |   |    └── short_summary.specific.embryophyta_odb10.canu_0.35_busco.txt
+|   |   ├── flye
+|   |   |    └── short_summary.specific.embryophyta_odb10.flye_busco.txt
+|   |   ├── modified_flye
+|   |   |    └── short_summary.specific.embryophyta_odb10.modified_flye_busco.txt
+|   |   ├── pilon
+|   |   |    └── short_summary.specific.embryophyta_odb10.pilon_busco.txt
+|   |   ├── assemble_busco.sh
+│   ├── MUMmer
+|   |   ├── all_evaluation.sh
+|   |   ├── *.delta
+|   |   └── *.png
+│   ├── quast
+|   |   ├── canu_0.05
+|   |   |    └── report.pdf
+|   |   ├── canu_0.035
+|   |   |    └── report.pdf
+|   |   ├── flye
+|   |   |    └── report.pdf
+|   |   ├── modified_flye
+|   |   |    └── report.pdf
+|   |   ├── pilon
+|   |   |    └── report.pdf
+|   |   ├── all_quast.sh
+│   ├── reapr
+│   │   └── assemble_reapr.sh
+├── Expression
+│   ├── augustus_hints_cleaned_fixed.gff
+│   ├── change.py
+│   ├── clean_gff.py
+|   ├── different_gene.R
+│   ├── expression_counts.sh
+│   ├── fix_gff_attributes.py
+│   ├── GO.R
+│   ├── KO.R
+│   ├── same.py
+│   ├── seq_match.R
+│   └── *_counts.txt
 ├── Illumina
 │   ├── SRR6058604_scaffold_06.1P.fastq.gz
 │   ├── SRR6058604_scaffold_06.2P.fastq.gz
@@ -118,15 +196,25 @@ Data Management Plan
 │        ├── SRR6156067_scaffold_06.1.fastq.gz
 │        ├── SRR6156067_scaffold_06.2.fastq.gz
 │        ├── SRR6156069_scaffold_06.1.fastq.gz
-│        ├── SRR6156069_scaffold_06.2.fastq.gz
+│        └── SRR6156069_scaffold_06.2.fastq.gz
 │   ├── untrimmed
-│       └── rna_pre.sh
+│       ├── rna_pre.sh
+│       ├── expression_counts.sh
+│       ├── pilon_STAR.sh
+│       ├── rna_pre.sh
+│       ├── *_counts.txt
+│       ├── *.bam
 │       ├── SRR6040095_scaffold_06.1.fastq.gz
 │       ├── SRR6040095_scaffold_06.2.fastq.gz
 │       ├── SRR6040095_scaffold_06_paired.1.fastq.gz
 │       ├── SRR6040095_scaffold_06_paired.2.fastq.gz
 │       ├── SRR6040095_scaffold_06_unpaired.1.fastq.gz
 │       └── SRR6040095_scaffold_06_unpaired.2.fastq.gz
+├── RNA_Trinity
+│   ├── rna_trinity.sh
+│   ├── stat.sh
+│   ├── Stat.txt
+│   └── Trinity.tmp.fasta
 ```
 
 
