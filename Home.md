@@ -182,6 +182,8 @@ Data Management Plan
 │   ├── SRR6058604_scaffold_06_paired.2P.fastq.gz
 │   ├── SRR6058604_scaffold_06_unpaired.1P.fastq.gz
 |   ├── SRR6058604_scaffold_06_unpaired.2P.fastq.gz
+│   ├── fastqc.sh
+|   ├── count.sh
 │   └── illumina_pre.sh
 ├── PacBio
 │   └── SRR6037732_scaffold_06.fq.gz
