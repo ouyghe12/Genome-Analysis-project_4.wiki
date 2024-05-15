@@ -45,7 +45,9 @@ Figure 6:![down_genes_dotplot_go](https://github.com/ouyghe12/Genome-Analysis-pr
 
 Table 2:![Screenshot 2024-05-15 at 23 02 27](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/484c5638-ad27-4ded-b85e-c1eacd616ca8)
 
-Analysis of the vcf file revealed many alleles with frequencies close to 0.5, likely due to the data originating from a mixed sample of multiple individuals, each with different alleles at certain loci.
+Analysis of the vcf file revealed many alleles with frequencies close to 0.5, likely due to the data originating from a mixed sample of multiple individuals, each with different alleles at certain loci(Figure 7).
+
+Figure 7:![frequency_distribution](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/94d68b49-0d61-4089-bd31-14c298864c8d)
 
 Quast results revealed that identical contig numbers across different length thresholds, with the Number of contigs (>= 50,000 bp) being 78 for Flye and Pilon. The largest contig was 1,647,539 bp in Flye and 1,646,237 bp in Pilon, with nearly identical GC content of around 31%. The N50 values were very similar, 433,783 bp for Flye and 433,451 bp for Pilon, and both reports indicated 0 N's per 100 kbp, showing no gaps in the sequences. However, predictions based on k-mer distributions suggested that the assembly results should approach 256 MB, indicating that the total length of the assemblies was considerably smaller than the estimated genome size, possibly due to incomplete genome coverage or the presence of highly repetitive regions (report in folder/Evaluation /quast/flye, pilon). BUSCO assessment of genome assembly completeness yielded results of 10.6% complete for Pilon (10.2% single-copy, 0.4% duplicated) and 10.7% complete for Flye (10.3% single-copy, 0.4% duplicated), with both assemblies exhibiting 88.9% missing BUSCOs. The low BUSCO completeness (below 11%) for both assemblies again suggests potential coverage issues (report in folder/Evaluation /busco/flye_busco, pilon_busco).
 
