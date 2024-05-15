@@ -1,11 +1,9 @@
-# Project planning
+# - Overview of the project
 
-## - Overview of the project
-
-### - Goals 
+## - Goals 
 This study aims to describe a draft genome assembly of the D.zibethinus Musang King cultivar and characterize important genes and pathways involved in different processes in different tissues of durian.
 
-### - Type of data and sample
+## - Type of data and sample
 | SRA         | Data     | Tissue                                      | Tool    |
 |-------------|----------|---------------------------------------------|---------|
 | SRR6058604  | WGS      | Fruit stalk of D. zibethinus (Musang King)  | Illumina|
@@ -21,7 +19,7 @@ This study aims to describe a draft genome assembly of the D.zibethinus Musang K
 | SRR6040095  | RNA-seq  | Aril 1 of D. zibethinus (Musang King)       | Illumina|
 
 
-## - Which analyses/software
+# - Which analyses/software
 
 ```mermaid
 graph TD
@@ -38,7 +36,7 @@ graph TD
     annotation_gff(annotation.gff) --> GO/KEGG
 ```
 
-## - Time frame
+# - Time frame
 
 | Day  | Hours | Process            | Status     | Data Type     | Software    | Estimated Time |
 |------|-------|--------------------|------------|---------------|-------------|----------------|
@@ -64,7 +62,7 @@ graph TD
 | 15/5 | 6h    | Writing Report     | Completed  | --            | Word        | 5h             |
 
 
-### - Data management plan
+# - Data management plan
 ```text
 Data Management Plan
 ├── Align
