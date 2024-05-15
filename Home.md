@@ -3,7 +3,7 @@
 ## - Overview of the project
 
 ### - Goals 
-This study aims to describe a draft genome assembly of the D.zibethinus Musang King cultivar and characterize important genes and pathways involved in different processes in different tissue of durian.
+This study aims to describe a draft genome assembly of the D.zibethinus Musang King cultivar and characterize important genes and pathways involved in different processes in different tissues of durian.
 
 ### - Type of data and sample
 | SRA         | Data     | Tissue                                      | Tool    |
@@ -21,7 +21,7 @@ This study aims to describe a draft genome assembly of the D.zibethinus Musang K
 | SRR6040095  | RNA-seq  | Aril 1 of D. zibethinus (Musang King)       | Illumina|
 
 
-## - Which analyses / software
+## - Which analyses/software
 
 ```mermaid
 graph TD
@@ -58,7 +58,7 @@ graph TD
 | 9/5  | 21h   | Extra analyses     | Completed  | WGS (PacBio)  | Canu        | 17h            |
 | 9/5  | 4h    | Extra analyses     | Completed  | WGS           | BUSCO       | 2h             |
 | 9/5  | 0.5h  | Extra analyses     | Completed  | WGS           | MUMmer      | 30min          |
-| 13/5 | 5.5h  | Extra analyses     | Completed  | RNA-seq       | Trinity     | 6h             |
+| 13/5 | 6.5h  | Extra analyses     | Completed  | RNA-seq       | Trinity     | 6h             |
 | 13/5 | 3h    | Extra analyses     | Completed  | RNA-seq       | GO/KEGG     | 2h             |
 | 13/5 | 0.5h  | Extra analyses     | Completed  | RNA-seq       | vcftools    | 30min          |
 | 15/5 | 6h    | Writing Report     | Completed  | --            | Word        | 5h             |
@@ -83,7 +83,10 @@ Data Management Plan
 |   |   ├── *.frq
 |   |   ├── vcf.R
 |   |   ├── merged.vcf
-│   │   └──assembly_pilon.sh
+│   │   └── assembly_pilon.sh
+|   ├── post_mapping
+|   |   ├── post_mapping.sh
+│   │   └── *.out
 │   ├── p_i_bwa.sh
 │   ├── p_i_bwa_un.sh
 │   ├── sam_bam.sh
@@ -156,6 +159,9 @@ Data Management Plan
 |   |   ├── all_quast.sh
 │   ├── reapr
 │   │   └── assemble_reapr.sh
+│   ├── kmer.py
+│   ├── kmer.sh
+│   └── kmer_histogram.txt
 ├── Expression
 │   ├── augustus_hints_cleaned_fixed.gff
 │   ├── change.py
@@ -214,7 +220,7 @@ Data Management Plan
 │   ├── rna_trinity.sh
 │   ├── stat.sh
 │   ├── Stat.txt
-│   └── Trinity.tmp.fasta
+│   └── trinity_out.Trinity.fasta
 ```
 # Project Results
 Using default parameters in Flye software and referencing the genome size of 27.39 Gb from the NCBI database, genome assembly was performed on 1.7 Gb of original data (SRR6037732_scaffold_06.fq.gz) obtained from PacBio sequencing. The assembly resulted in a sequence size of 33.16 MB. Subsequently, 666 MB of original data from Illumina sequencing (SRR6058604_scaffold_06.1P.fastq.gz, SRR6058604_scaffold_06.2P.fastq.gz) was quality-controlled using Trimmomatic. The quality-controlled results were aligned using BWA to generate BAM files. The assembly from Flye, in conjunction with the BAM files, was further assembled using Pilon, resulting in an assembly size of 32.98 MB. This assembly was processed with RepeatMasker, yielding a sequence size of 33.22 MB for subsequent analyses. Results from RepeatMasker indicated that interspersed repeats constituted 17.92% of the sequence, with retroelements being the predominant repeat element, accounting for 14.00% of the total sequence, of which LTR elements comprised the largest portion at 13.23%. DNA transposons constituted 2.45%, with MULE-MuDR and hobo-Activator being the primary types. Simple repeats and low-complexity sequences accounted for 2.29% and 0.93%, respectively.
@@ -231,6 +237,6 @@ Attempts to improve assembly results included using Canu and modifying Flye para
 
 The transcriptome bam files were re-mapped to the assembly results, with mapping rates of 83.26% for Flye and the modified Flye, and 83.88% for Pilon, while Canu achieved mapping rates of 86.39% and 86.36%, respectively.
 
-Transcriptome assembly using Trinity yielded an assembly result of 86.53 MB, with a Contig N50 of 3698 for all transcript contigs and 759 for only the longest isoform per 'gene', and a GC content of 37.84%.
+Transcriptome assembly using Trinity yielded an assembly result of 28 MB, with a Contig N50 of 2092 for all transcript contigs N50 of 770 for only the longest isoform per 'gene', and a GC content of 37.26%.
 
 
