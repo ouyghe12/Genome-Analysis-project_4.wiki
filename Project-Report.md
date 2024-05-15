@@ -24,7 +24,26 @@ Transcript variants were analyzed using bowtie2, samtools, and bcftools, with Pi
 # Results
 The Flye software assembled a genome of 33.16MB, while the Pilon assembly resulted in a genome size of 32.98 MB.  Pilon assembly result was processed with RepeatMasker, yielding a sequence size of 33.22 MB for subsequent analyses. Results from RepeatMasker indicated that interspersed repeats constituted 17.92% of the sequence, with retroelements being the predominant repeat element, accounting for 14.00% of the total sequence, of which LTR elements comprised the largest portion at 13.23%. DNA transposons constituted 2.45%, with MULE-MuDR and hobo-Activator being the primary types. Simple repeats and low-complexity sequences accounted for 2.29% and 0.93%, respectively (Table 1). Annotation using the BRAKER software, with the AUGUSTUS tool identified 2928 genes, and eggNOG-mapper annotated 2183 genes for GO and KEGG pathways.
 
+Table 1:![Screenshot 2024-05-15 at 22 56 15](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/3c2175e3-34ad-4ce7-8a63-dc49822fa789)
+
+
 A total of 1029 genes showed significant differential expression in the transcriptomes of Musang King's roots, stems, leaves, and aril, as well as in the aril transcriptome of Monthong. The PCA of the 9 samples is shown in Figure 1. The heatmap of the top 30 significantly differentially expressed genes is shown in Figure 2. Of these, 484 genes were upregulated, where 'response to lipid' and 'cellular response to hormone stimulus' were among the most significantly enriched GO terms, indicating a vital role in lipid and hormone response processes (Figure 3). The Ribosome pathway was the most enriched considerably, suggesting a key role in protein synthesis(Figure 4). And 439 genes were downregulated. These genes were significantly enriched in the 'Coronavirus disease - COVID-19' and 'Ribosome' pathways, indicating their importance in viral infection responses and protein synthesis (Figure 5). The GO terms 'nucleolus' and 'cellular response to oxygen-containing compound' were significantly enriched among downregulated genes, underscoring their roles in nucleolar functions and responses to oxygenated compounds (Figure 6). The pairwise comparison analysis of the 9 samples, including the statistically significant upregulated and downregulated genes, is shown in Table 2. All pairwise sample comparison plots generated using the DEseq2 R package are located in the folder /R/deseq.
+
+Figure 1:![PCA](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/1884c992-b9fd-4b23-9b91-67632039bc69)
+
+
+Figure 2:![Heatmap](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/a064589d-3da4-48ea-8e0b-b43912ca5fcf)
+![Screenshot 2024-05-15 at 22 58 37](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/16968bed-f16e-4a3c-8c04-b1d839bd4ddb)
+
+Figure 3:![up_genes_dotplot_go](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/74136ac8-cbe0-46ab-8aa4-39b56e816a8b)
+
+Figure 4:![up_genes_dotplot](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/d84e8974-4671-496c-8ce9-b93a08dde66f)
+
+Figure 5:![down_genes_dotplot](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/2e5e0000-17ed-4d70-a806-9d008c43921f)
+
+Figure 6:![down_genes_dotplot_go](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/5fa5bb66-2457-4382-bece-d025f87ee9c2)
+
+Table 2:![Screenshot 2024-05-15 at 23 02 27](https://github.com/ouyghe12/Genome-Analysis-project_4/assets/61512869/484c5638-ad27-4ded-b85e-c1eacd616ca8)
 
 Analysis of the vcf file revealed many alleles with frequencies close to 0.5, likely due to the data originating from a mixed sample of multiple individuals, each with different alleles at certain loci.
 
